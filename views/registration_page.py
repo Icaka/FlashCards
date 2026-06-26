@@ -1,8 +1,8 @@
 import tkinter as tk
 from tkinter import messagebox
-# from interface.login_page import LoginPage
-from user_controller import UserController
-from user_registration import UserRegistration
+# from views.login_page import LoginPage
+from controllers.user_controller import UserController
+from models.user_registration import UserRegistration
 
 
 class RegistrationPage(tk.Frame):
@@ -61,7 +61,7 @@ class RegistrationPage(tk.Frame):
         return False
 
     def back_to_login(self):
-        from interface.login_page import LoginPage
+        from views.login_page import LoginPage
         print('back to login BUTTON PRESSED')
         # messagebox.showinfo('login_button', 'login button pressed')
         self.switch_view(LoginPage)

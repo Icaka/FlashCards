@@ -1,6 +1,6 @@
-from flash_card import FlashCard
-from flash_card_repository import FlashCardRepository
-from flash_card_repository_json import FlashCardRepositoryJson
+from models.flash_card import FlashCard
+from repositories.flash_card_repository import FlashCardRepository
+from repositories.flash_card_repository_json import FlashCardRepositoryJson
 
 
 class FlashCardController:

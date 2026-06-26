@@ -1,5 +1,5 @@
-from flash_card import FlashCard
-from flash_card_repository import FlashCardRepository
+from models.flash_card import FlashCard
+from repositories.flash_card_repository import FlashCardRepository
 
 class Category:
     def __init__(self, name):

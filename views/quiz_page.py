@@ -1,8 +1,8 @@
 import tkinter as tk
 from tkinter import messagebox
-from user_controller import UserController
-from flash_card_controller import FlashCardController
-from quiz_controller import QuizController
+from controllers.user_controller import UserController
+from controllers.flash_card_controller import FlashCardController
+from controllers.quiz_controller import QuizController
 
 
 class QuizPage(tk.Frame):
@@ -81,5 +81,5 @@ class QuizPage(tk.Frame):
         self.next_card()
 
     def go_back(self):
-        from interface.home_page import HomePage
+        from views.home_page import HomePage
         self.switch_page(HomePage)

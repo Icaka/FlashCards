@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
-from user_controller import UserController
-from flash_card_controller import FlashCardController
+from controllers.user_controller import UserController
+from controllers.flash_card_controller import FlashCardController
 
 
 class HomePage(tk.Frame):
@@ -26,13 +26,13 @@ class HomePage(tk.Frame):
     def logout(self):
         self.u_controller.logout()
         messagebox.showinfo('logout', 'Logging out')
-        from interface.login_page import LoginPage
+        from views.login_page import LoginPage
         self.switch_page(LoginPage)
 
     def card_create(self):
-        from interface.card_creation_page import CardCreationPage
+        from views.card_creation_page import CardCreationPage
         self.switch_page(CardCreationPage)
 
     def enter_quiz_page(self):
-        from interface.quiz_page import QuizPage
+        from views.quiz_page import QuizPage
         self.switch_page(QuizPage)

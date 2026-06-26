@@ -1,5 +1,5 @@
-from card_representation import CardRepresentation
-from flash_card import FlashCard
+from models.card_representation import CardRepresentation
+from models.flash_card import FlashCard
 
 
 class User:

@@ -1,20 +1,20 @@
 import json
-from user import User
-from user_repository import UserRepository
-from user_repository_json import UserRepositoryJson
+from models.user import User
+from repositories.user_repository import UserRepository
+from repositories.user_repository_json import UserRepositoryJson
 # from icecream import ic
 
-from flash_card import FlashCard
-from flash_card_repository import FlashCardRepository
-from flash_card_repository_json import FlashCardRepositoryJson
-from card_representation import CardRepresentation
-from flash_card_controller import FlashCardController
-from user_controller import UserController
-from user_registration import UserRegistration
+from models.flash_card import FlashCard
+from repositories.flash_card_repository import FlashCardRepository
+from repositories.flash_card_repository_json import FlashCardRepositoryJson
+from models.card_representation import CardRepresentation
+from controllers.flash_card_controller import FlashCardController
+from controllers.user_controller import UserController
+from models.user_registration import UserRegistration
 
-from quiz_controller import QuizController
-from flash_card_factory import FlashCardFactory
-from interface.main_app import MainApp
+from controllers.quiz_controller import QuizController
+from repositories.flash_card_factory import FlashCardFactory
+from views.main_app import MainApp
 
 if __name__ == '__main__':
     # with open("database.json") as d:

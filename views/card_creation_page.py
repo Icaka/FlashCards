@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import messagebox
-from flash_card_controller import FlashCardController
+from controllers.flash_card_controller import FlashCardController
 
 
 class CardCreationPage(tk.Frame):
@@ -40,7 +40,7 @@ class CardCreationPage(tk.Frame):
         messagebox.showinfo('creation', 'Card creation failed')
 
     def go_back(self):
-        from interface.home_page import HomePage
+        from views.home_page import HomePage
         self.switch_page(HomePage)
 
     def print_cards(self):

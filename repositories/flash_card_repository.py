@@ -1,4 +1,4 @@
-from flash_card import FlashCard
+from models.flash_card import FlashCard
 
 
 class FlashCardRepository:

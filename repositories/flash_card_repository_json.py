@@ -1,7 +1,7 @@
 import json
 
-from flash_card import FlashCard
-from flash_card_repository import FlashCardRepository
+from models.flash_card import FlashCard
+from repositories.flash_card_repository import FlashCardRepository
 
 DEFAULT_CARDS_DB_FILE = "database.json"
 DEFAULT_CARDS_DB_SAVE_FILE = 'databases/flash_cards.json'

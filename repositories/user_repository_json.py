@@ -1,7 +1,7 @@
 import json
 
-from user import User
-from user_repository import UserRepository
+from models.user import User
+from repositories.user_repository import UserRepository
 # from icecream import ic
 
 DEFAULT_USERS_DB_FILE = "database.json"

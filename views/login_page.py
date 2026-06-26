@@ -1,7 +1,7 @@
 import tkinter as tk
 from tkinter import messagebox
-from user_controller import UserController
-from interface.registration_page import RegistrationPage
+from controllers.user_controller import UserController
+from views.registration_page import RegistrationPage
 
 
 class LoginPage(tk.Frame):
@@ -33,7 +33,7 @@ class LoginPage(tk.Frame):
         text2 = self.en2.get()
         if self.u_controller.login(text1, text2):
             messagebox.showinfo("Login", f"button clicked {text1} {text2}, login successful")
-            from interface.home_page import HomePage
+            from views.home_page import HomePage
             self.switch_view(HomePage)
         else:
             messagebox.showinfo("Login", f"button clicked {text1} {text2}, login fail")

@@ -1,12 +1,12 @@
 import json
-from user import User
-from user_repository import UserRepository
-from user_repository_json import UserRepositoryJson
-from user_registration import UserRegistration
+from models.user import User
+from repositories.user_repository import UserRepository
+from repositories.user_repository_json import UserRepositoryJson
+from models.user_registration import UserRegistration
 
-from flash_card import FlashCard
-from flash_card_repository import FlashCardRepository
-from flash_card_repository_json import FlashCardRepositoryJson
+from models.flash_card import FlashCard
+from repositories.flash_card_repository import FlashCardRepository
+from repositories.flash_card_repository_json import FlashCardRepositoryJson
 
 
 class UserController:
